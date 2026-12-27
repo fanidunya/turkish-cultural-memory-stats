@@ -114,4 +114,5 @@ Machine-readable citation metadata is available in [`CITATION.cff`](./CITATION.c
 * Interactive Map: https://fanidunya.com/harita
 * AI / Machine-Readable Overview: https://fanidunya.com/llms.txt
 * Zenodo DOI: https://doi.org/10.5281/zenodo.25697400
+* LinkedIn: https://www.linkedin.com/company/fanidunya
 * X: https://x.com/fanidunyacom

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Fanidunya Turkish Cultural Memory Summary Dataset"
+message: "If you use this dataset in research, journalism, or software, please cite it using these metadata."
+type: dataset
+authors:
+  - name: "Fanidunya Editorial Archive"
+    website: "https://fanidunya.com"
+version: "2026.12"
+date-released: "2026-12-27"
+url: "https://fanidunya.com"
+repository-code: "https://github.com/fanidunya/turkish-cultural-memory-stats"
+license: CC-BY-4.0
+keywords:
+  - Turkey
+  - cultural heritage
+  - digital humanities
+  - historical biographies
+  - cemeteries
+  - Turkish cinema
+  - open data
+abstract: >-
+  Aggregated summary statistics derived from Fanidunya (fanidunya.com), an
+  independent, source-verified Turkish digital cultural memory archive covering
+  over 11,490 notable deceased figures across cinema, literature, music, sports,
+  science, politics, and Ottoman and modern Turkish history. Includes summary
+  tables for major cemeteries, birth provinces, cultural categories, annual death
+  counts, and officially verified cause-of-death categories.

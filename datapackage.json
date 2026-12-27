@@ -1,0 +1,196 @@
+{
+  "profile": "tabular-data-package",
+  "name": "fanidunya-turkish-cultural-memory-stats",
+  "title": "Fanidunya Turkish Cultural Memory Summary Dataset",
+  "description": "Aggregated, source-verified summary statistics on notable deceased figures in Turkish cultural, artistic, scientific, political, and sports history compiled by Fanidunya (fanidunya.com).",
+  "version": "2026.12",
+  "homepage": "https://fanidunya.com",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Fanidunya Editorial Archive",
+      "path": "https://fanidunya.com",
+      "role": "author"
+    }
+  ],
+  "keywords": [
+    "turkey",
+    "cultural-heritage",
+    "biography",
+    "cemeteries",
+    "digital-humanities",
+    "history",
+    "turkish-cinema",
+    "open-data"
+  ],
+  "resources": [
+    {
+      "name": "cemeteries_summary",
+      "path": "data/cemeteries_summary.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Major cemeteries with at least 10 sourced burial records in Fanidunya.",
+      "schema": {
+        "fields": [
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "cemetery_name",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "profile_count",
+            "type": "integer"
+          },
+          {
+            "name": "canonical_url",
+            "type": "string",
+            "format": "uri"
+          }
+        ]
+      }
+    },
+    {
+      "name": "birth_cities_summary",
+      "path": "data/birth_cities_summary.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Aggregated counts of notable deceased figures by Turkish province of birth.",
+      "schema": {
+        "fields": [
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "profile_count",
+            "type": "integer"
+          },
+          {
+            "name": "canonical_url",
+            "type": "string",
+            "format": "uri"
+          }
+        ]
+      }
+    },
+    {
+      "name": "categories_summary",
+      "path": "data/categories_summary.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Distribution of published archive profiles across 18 cultural and historical domains.",
+      "schema": {
+        "fields": [
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "name_tr",
+            "type": "string"
+          },
+          {
+            "name": "profile_count",
+            "type": "integer"
+          },
+          {
+            "name": "canonical_url",
+            "type": "string",
+            "format": "uri"
+          }
+        ]
+      }
+    },
+    {
+      "name": "death_years_summary",
+      "path": "data/death_years_summary.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Annual counts of published profiles with verified death years (378–2026).",
+      "schema": {
+        "fields": [
+          {
+            "name": "death_year",
+            "type": "integer"
+          },
+          {
+            "name": "profile_count",
+            "type": "integer"
+          },
+          {
+            "name": "canonical_url",
+            "type": "string",
+            "format": "uri"
+          }
+        ]
+      }
+    },
+    {
+      "name": "verified_causes_summary",
+      "path": "data/verified_causes_summary.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Aggregated counts of publicly verified causes of death confirmed by national or institutional sources.",
+      "schema": {
+        "fields": [
+          {
+            "name": "key",
+            "type": "string"
+          },
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "label_tr",
+            "type": "string"
+          },
+          {
+            "name": "parent_key",
+            "type": "string"
+          },
+          {
+            "name": "direct_verified_count",
+            "type": "integer"
+          },
+          {
+            "name": "total_with_subcategories",
+            "type": "integer"
+          },
+          {
+            "name": "canonical_url",
+            "type": "string",
+            "format": "uri"
+          }
+        ]
+      }
+    }
+  ]
+}

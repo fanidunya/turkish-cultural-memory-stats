@@ -1,0 +1,12 @@
+key,slug,label_tr,parent_key,direct_verified_count,total_with_subcategories,canonical_url
+heart_attack,kalp-krizi,Kalp krizi,cardiovascular,229,229,https://fanidunya.com/olum-nedeni/kalp-krizi
+cancer,kanser,Kanser,,137,137,https://fanidunya.com/olum-nedeni/kanser
+cardiovascular,kalp-damar-hastaliklari,Kalp ve damar hastalıkları,,68,301,https://fanidunya.com/olum-nedeni/kalp-damar-hastaliklari
+respiratory,solunum-yolu-hastaliklari,Solunum sistemi hastalıkları,,48,48,https://fanidunya.com/olum-nedeni/solunum-yolu-hastaliklari
+traffic,trafik-kazasi,Trafik kazası,accident,47,47,https://fanidunya.com/olum-nedeni/trafik-kazasi
+infectious,enfeksiyon-hastaliklari,Enfeksiyon hastalıkları,,44,44,https://fanidunya.com/olum-nedeni/enfeksiyon-hastaliklari
+age_related,yasa-bagli-nedenler,Yaşa bağlı nedenler,,21,21,https://fanidunya.com/olum-nedeni/yasa-bagli-nedenler
+accident,kaza,Kaza,,18,66,https://fanidunya.com/olum-nedeni/kaza
+stroke,inme,İnme,cardiovascular,4,4,https://fanidunya.com/olum-nedeni/inme
+aviation,havacilik-kazasi,Havacılık kazası,accident,1,1,https://fanidunya.com/olum-nedeni/havacilik-kazasi
+other,diger,Diğer,,141,141,https://fanidunya.com/olum-nedeni/diger

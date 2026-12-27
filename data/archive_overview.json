@@ -1,0 +1,24 @@
+{
+  "dataset": "Fanidunya Turkish Cultural Memory Summary Dataset",
+  "version": "2026.12",
+  "generated_at": "2026-12-27",
+  "source_archive": "https://fanidunya.com",
+  "editorial_principles": "https://fanidunya.com/yayin-ilkeleri",
+  "license": "CC-BY-4.0",
+  "metrics": {
+    "total_published": 11498,
+    "with_death_date": 11473,
+    "with_birth_date": 11272,
+    "with_burial_place": 7137,
+    "with_public_verified_cause": 758,
+    "min_death_year": 378,
+    "max_death_year": 2026
+  },
+  "table_counts": {
+    "cemeteries_listed": 61,
+    "birth_cities_listed": 81,
+    "categories_listed": 18,
+    "death_years_listed": 458,
+    "verified_cause_categories_listed": 11
+  }
+}

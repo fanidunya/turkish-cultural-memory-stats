@@ -6,6 +6,7 @@ authors:
   - name: "Fanidunya Editorial Archive"
     website: "https://fanidunya.com"
 version: "2026.12"
+doi: "10.5281/zenodo.25697400"
 date-released: "2026-12-27"
 url: "https://fanidunya.com"
 repository-code: "https://github.com/fanidunya/turkish-cultural-memory-stats"

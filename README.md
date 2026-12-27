@@ -1,5 +1,6 @@
 # Fanidunya Turkish Cultural Memory Summary Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25697400.svg)](https://doi.org/10.5281/zenodo.25697400)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Source Archive](https://img.shields.io/badge/Archive-fanidunya.com-1f4e5f.svg)](https://fanidunya.com)
 
@@ -98,7 +99,11 @@ All tabular files use UTF-8 encoding with standard CSV headers and are formally 
 
 This dataset is released under **[CC BY 4.0](./LICENSE)**. If you use these statistics in academic research, data journalism, visualizations, or software, please cite:
 
-> Fanidunya Editorial Archive (2026). *Fanidunya Turkish Cultural Memory Summary Dataset* (Version 2026.12) [Data set]. Fanidunya. https://fanidunya.com
+> Fanidunya Editorial Archive (2026). *Fanidunya Turkish Cultural Memory Summary Dataset* (Version 2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25697400
+
+* Latest version DOI (all versions): `10.5281/zenodo.25697400`
+* Version `2026.12` DOI: `10.5281/zenodo.25697401`
+* Zenodo record: https://zenodo.org/records/25697401
 
 Machine-readable citation metadata is available in [`CITATION.cff`](./CITATION.cff).
 
@@ -108,4 +113,5 @@ Machine-readable citation metadata is available in [`CITATION.cff`](./CITATION.c
 * Editorial Principles: https://fanidunya.com/yayin-ilkeleri
 * Interactive Map: https://fanidunya.com/harita
 * AI / Machine-Readable Overview: https://fanidunya.com/llms.txt
+* Zenodo DOI: https://doi.org/10.5281/zenodo.25697400
 * X: https://x.com/fanidunyacom
